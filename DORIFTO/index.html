@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DORIFTO | Ultimate Drift Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> </head>
+    <link rel="shortcut icon" href="./assets/image/logo-transparente.png" type="image/x-icon">
+<body class="relative">
+
+    <!-- Nav Bar -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-90 backdrop-filter backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <span class="racing-font text-3xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600">DORIFTO</span>
+                </div>
+
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-white hover:text-orange-500 transition duration-300">Home</a>
+                    <a href="#events" class="text-white hover:text-orange-500 transition duration-300">Eventos</a>
+                    <a href="#cars" class="text-white hover:text-orange-500 transition duration-300">Carros</a>
+                    <a href="#tracks" class="text-white hover:text-orange-500 transition duration-300">Pistas</a>
+                    <a href="#prof" class="text-white hover:text-orange-500 transition duration-300">Professores</a>
+                    <a href="#contact" class="text-white hover:text-orange-500 transition duration-300">Contatos</a>
+                </div>
+                
+
+                <!-- Esconder Menu -->
+                <div class="md:hidden">
+                    <button class="text-white focus:outline-none" id="mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-black bg-opacity-90 w-full" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-white hover:text-orange-500">Home</a>
+                <a href="#events" class="block px-3 py-2 text-white hover:text-orange-500">Eventos</a>
+                <a href="#cars" class="block px-3 py-2 text-white hover:text-orange-500">Carros</a>
+                <a href="#tracks" class="block px-3 py-2 text-white hover:text-orange-500">Pistas</a>
+                <a href="#prof" class="block px-3 py-2 text-white hover:text-orange-500">Professores</a>
+                <a href="#contact" class="block px-3 py-2 text-white hover:text-orange-500">Contatos</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Landing Page -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="container mx-auto px-6 z-10 text-center">
+            <h1 class="racing-font text-5xl md:text-8xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-6">
+                DORIFTO <span class="racing-font text-5xl md:text-8xl text-transparent bg-clip-text  text-white">SCHOOL</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-white mb-10 max-w-3xl mx-auto">
+                Experimente a adrenalina máxima com os cursos de drift mais extremos do mundo.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+
+                <a href="#precos">
+                <button  class="px-8 py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-full font-bold uppercase tracking-wider hover:from-red-600 hover:to-orange-500 transition duration-300 transform hover:scale-105">
+                    COMEÇAR AGORA!   
+                </button>
+                </a>
+
+                <a href="#sobre">
+                <button class="px-8 py-3 border-2 border-white text-white rounded-full font-bold uppercase tracking-wider hover:bg-white hover:text-black transition duration-300 transform hover:scale-105">
+                    <a href="sobre.html">SAIBA MAIS!</a>
+                </button>
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-0 right-0 flex justify-center">
+            <div class="relative floating">
+                <img id="seta-indicadora" src="./assets/image/image-Photoroom.png" alt="seta">
+            </div>
+        </div>
+    </section>
+
+
+
+<!-- Eventos Futuros -->
+    <section id="events" class="py-20 bg-black relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+                EVENTOS FUTUROS
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="./assets/image/evento.jpg" 
+                             alt="Drift Event" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-orange-600 text-white text-xs font-bold px-2 py-1 rounded">NOVO</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Dorifto X</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-calendar-alt mr-2"></i>
+                            <span>Dez 12, 2025</span>
+                            <i class="fas fa-map-marker-alt mx-4"></i>
+                            <span>São Mateus, São Paulo</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">
+                            Experimente as ruas iluminadas por néon, transformadas no principal playground para drift.
+                        </p>
+                        
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="./assets/image/evento inter.jpg" 
+                             alt="Drift Event" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Track Day Radical</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-calendar-alt mr-2"></i>
+                            <span>Dez 24, 2025</span>
+                            <i class="fas fa-map-marker-alt mx-4"></i>
+                            <span>Interlagos, São Paulo</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">
+                            Dia aberto na pista do lendário Interlagos! Derrape nas mesmas curvas onde os ídolos do drift brasileiro fizeram história. Frota Dorifto disponível para aluguel ou traga seu carro.
+                        </p>
+                        
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="./assets/image/Professor Whitt.jpg" 
+                             alt="Drift Event" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                        <!-- <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded">VIP ONLY</span>
+                        </div> -->
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2"> Clínica VIP</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-calendar-alt mr-2"></i>
+                            <span>Jan 5, 2026</span>
+                            <i class="fas fa-map-marker-alt mx-4"></i>
+                            <span>Centro de Treinos, Rio de Janeiro</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">
+                            Workshop exclusivo com "Mad Mike" Whiddett (lenda do drift mundial)! Aprenda técnicas de angle control e smoke show, usando o famoso RX-7 dele.
+                        </p>
+                        <a href="#precos">
+                        <button class="w-full py-2 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-lg font-bold hover:from-red-600 hover:to-orange-500 transition duration-300">
+                            Aplicar para convite
+                        </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Proximo Evento -->
+    <section class="py-16 bg-gradient-to-r from-gray-900 to-black relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-10">
+                PROXIMO EVENTO
+            </h2>
+            
+            <div class="flex justify-center mb-10">
+                <div>
+                    <div class="countdown-number" id="days">29</div>
+                    <div class="text-white mt-2">DIAS</div>
+                </div>
+                <div>
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="text-white mt-2">HORAS</div>
+                </div>
+                <div>
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="text-white mt-2">MINUTOS</div>
+                </div>
+                <div>
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="text-white mt-2">SEGUNDOS</div>
+                </div>
+            </div>
+            
+            <h3 class="text-2xl md:text-3xl text-white mb-6">CAMPEONATO DE DRIFT 2025</h3>
+            <p class="text-gray-300 max-w-3xl mx-auto mb-8">
+                Testemunhe os drifters mais habilidosos lutarem pelo título de campeão no Playground NEON.
+            </p>
+
+            <a href="#home">
+            <button class="px-8 py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-full font-bold uppercase tracking-wider hover:from-red-600 hover:to-orange-500 transition duration-300 transform hover:scale-105">
+                Seja DORIFTO!
+            </button>
+            </a>
+        </div>
+    </section>
+
+    <!-- Melhores Carros -->
+    <section id="bcars" class="py-20 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+                NOSSOS MELHORES CARROS
+            </h2>
+            
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Nissan S15 -->
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-auto overflow-hidden">
+                        <img id="s15" src="./assets/image/s15.jpg" 
+                             alt="Nissan Silvia S15" class="w-full h-full object-contain">
+                        
+
+                        <div class="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black to-transparent"></div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black to-transparent"></div>
+
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Nissan Silvia S15</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-horse-head mr-2"></i>
+                            <span>280 HP</span>
+                            <i class="fas fa-tachometer-alt mx-4"></i>
+                            <span>2.0L Turbo</span>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm">
+                            A icônica máquina de deriva com distribuição de peso perfeita e manuseio preciso.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-500 font-bold">ESPECIAL</span>
+                            
+
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Toyota Supra -->
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-auto overflow-hidden">
+                        <img src="./assets/image/Supra.jpg" 
+                             alt="Toyota Supra MK4" class="w-full h-full object-contain">
+                        
+
+                        <div class="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black to-transparent"></div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black to-transparent"></div>
+
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-white mb-2">Toyota Supra MK4</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-horse-head mr-2"></i>
+                            <span>320 HP</span>
+                            <i class="fas fa-tachometer-alt mx-4"></i>
+                            <span>3.0L TW-Turbo</span>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm">
+                            Motor 2JZ lendário com potencial de afinação ilimitado. Uma besta do drift quando domada.
+                        </p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span id="preco" class="text-orange-500 font-bold">ESPECIAL</span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Mazada Rx7 -->
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-auto overflow-hidden">
+                        <img src="./assets/image/rx7.jpg" 
+                             alt="Mazda RX-7 FD3S" class="w-full h-full object-contain">
+                        
+
+                        <div class="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black to-transparent"></div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black to-transparent"></div>
+
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Mazda RX-7 FD3S</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-horse-head mr-2"></i>
+                            <span>255 HP</span>
+                            <i class="fas fa-tachometer-alt mx-4"></i>
+                            <span>1.3L Rotary</span>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm">
+                            A lenda movida a motor rotativo com equilíbrio perfeito e potência de alta rotação impressionante.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-500 font-bold">ESPECIAL</span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Skyline R34 -->
+                <div class="bg-gray-900 rounded-xl overflow-hidden car-card">
+                    <div class="relative h-auto overflow-hidden">
+                        <img src="./assets/image/r34.jpg" 
+                             alt="Nissan Skyline GT-R R34" class="w-full h-full object-contain">
+                        
+
+                        <div class="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black to-transparent"></div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black to-transparent"></div>
+
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Skyline GT-R R34</h3>
+                        <div class="flex items-center text-gray-400 mb-4">
+                            <i class="fas fa-horse-head mr-2"></i>
+                            <span>280 HP</span>
+                            <i class="fas fa-tachometer-alt mx-4"></i>
+                            <span>2.6L TW-Turbo</span>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm">
+                            O Godzilla do drift. Tração integral convertida em tração traseira para ângulo máximo.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-500 font-bold ">ESPECIAL</span>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Ver Todos os Carros -->
+            <div class="text-center mt-12">
+
+                <a href="#cars">
+                <button class="px-8 py-3 border-2 border-orange-500 text-orange-500 rounded-full font-bold uppercase tracking-wider hover:bg-orange-500 hover:text-white transition duration-300">
+                    Ver Todos os Carros
+                </button>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pistas -->
+    <section id="tracks" class="py-20 bg-black relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+               MELHORES PISTAS
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="track-card relative rounded-xl overflow-hidden h-96">
+                    <img src="./assets/image/Pista.jpg" 
+                         alt="pista-livre" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold text-white mb-2">Pista Livre</h3>
+                        <p class="text-gray-300 mb-4">
+                            O santo graal das pistas de drift com vários percursos.
+                        </p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>J. Santo André, São Paulo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="track-card relative rounded-xl overflow-hidden h-96">
+                    <img src="./assets/image/pista vip.jpg" 
+                         alt="pista-vip" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold text-white mb-2">Pista Dorifto</h3>
+                        <p class="text-gray-300 mb-4">
+                            Pista exclusiva da escola, com layout modular (pode ser alterado para drills específicos) e áreas de escape seguras. Onde os alunos viram lendas.
+                        </p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>Belo Horizonte, Minas Gerais</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="track-card relative rounded-xl overflow-hidden h-96">
+                    <img src="./assets/image/Autódromo.jpg" 
+                         alt="autodromo" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold text-white mb-2">O Templo da Velocidade Brasileira</h3>
+                        <p class="text-gray-300 mb-4">
+                            Pista profissional com retas desafiadoras e curvas técnicas, onde o drift vira espetáculo. Mesmo asfalto que recebeu o F1 e os maiores nomes do motorsport nacional.
+                        </p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>São Paulo, São Paulo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Carros B/P -->
+    <section id="cars" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+                FROTAS DE CARROS
+            </h2>
+            
+            <!-- Carros Basicos -->
+            <div class="mb-20">
+                <h3 class="text-2xl mb-8 text-gray-400">Frota Básica</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- AE86 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/ae86.jpg" alt="Toyota AE86" class="car-image w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Toyota AE86</h4>
+                            <p class="text-sm text-gray-300">The classic hachi-roku</p>
+                        </div>
+                    </div>
+                    
+                    <!-- S13 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/s13.jpg" alt="Nissan Silvia S13" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Nissan Silvia S13</h4>
+                            <p class="text-sm text-gray-300">The drift legend</p>
+                        </div>
+                    </div>
+                    
+                    <!-- E36 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/bmw.jpg" alt="BMW E36" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">BMW E36</h4>
+                            <p class="text-sm text-gray-300">German precision</p>
+                        </div>
+                    </div>
+                    
+                    <!-- RX-7 FC -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/rx7old.jpg" alt="Mazda RX-7 FC" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Mazda RX-7 FC</h4>
+                            <p class="text-sm text-gray-300">Rotary power</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 180SX -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/180.jpg" alt="Nissan 180SX" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Nissan 180SX</h4>
+                            <p class="text-sm text-gray-300">Hatchback hero</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Sierra RS Cosworth -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/Whisk_733bf12e04.jpg" alt="Ford Sierra RS Cosworth" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Sierra RS Cosworth</h4>
+                            <p class="text-sm text-gray-300">European muscle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carros Premium  -->
+            <div>
+                <h3 class="text-2xl mb-8 text-gray-400">Frota Especial</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- R32 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/r32.jpg" alt="Nissan Skyline R32" class="car-image w-full h-full object-cover">
+
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Nissan Skyline R32</h4>
+                            <p class="text-sm text-gray-300">Godzilla unleashed</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Supra MK4 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/Supra.jpg" alt="Toyota Supra MK4" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Toyota Supra MK4</h4>
+                            <p class="text-sm text-gray-300">2JZ power</p>
+                        </div>
+                    </div>
+                    
+                    <!-- S15 -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/s15.jpg" alt="BMW E46 M3" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">NISSAN S15</h4>
+                            <p class="text-sm text-gray-300">The ultimate drift machine</p>
+                        </div>
+                    </div>
+                    
+                    <!-- RX-7 FD -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/rx7.jpg" alt="Mazda RX-7 FD" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Mazda RX-7 FD</h4>
+                            <p class="text-sm text-gray-300">Rotary perfection</p>
+                        </div>
+                    </div>
+                    
+                    <!-- R34 GT-R -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/r34.jpg" alt="Nissan Skyline R34 GT-R" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Nissan Skyline R34 GT-R</h4>
+                            <p class="text-sm text-gray-300">The legend continues</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 350Z -->
+                    <div class="car-card relative group overflow-hidden rounded-lg h-64">
+                        <img src="./assets/image/350z.jpg" alt="Nissan 350Z" class="car-image w-full h-full object-cover">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <h4 class="racing-font text-xl">Nissan 350Z</h4>
+                            <p class="text-sm text-gray-300">Modern classic</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Instrutores -->
+    <section id="prof" class="py-20 px-4 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+               PROFESSORES
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Carlos -->
+                <div class="car-card relative group instructor-card relative overflow-hidden rounded-lg transition-all duration-300">
+                    
+                    <img src="./assets/image/Carlos.jpg" alt="Instructor Carlos" class="w-full h-96 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black-100 to-transparent flex flex-col justify-end p-8">
+                        <h3 class="racing-font text-2xl mb-1">Carlos</h3>
+                        <p class="text-orange-500 mb-4">D1GP Campeão 2018</p>
+                        <p class="text-sm">Com mais de 15 anos de drift competitivo, Carlos se especializa em entradas em alta velocidade e em percursos técnicos.</p>
+                        <div class="absolute top-4 right-4">
+                            <img src="./assets/image/D1GP.webp" alt="D1GP" class="w-12 h-12">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Ana -->
+                <div class="car-card relative group instructor-card relative overflow-hidden rounded-lg transition-all duration-300">
+                    <img src="./assets/image/Ana.jpg" alt="Instructor Ana" class="w-full h-96 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black-100 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="racing-font text-2xl mb-1">Ana</h3>
+                        <p class="text-orange-500 mb-4">Formula Drift Asia 2020</p>
+                        <p class="text-sm">Ana traz precisão e técnica ao seu ensino, com foco no controle do carro e na derrapagem em tandem. Correu com a TEAM ORANGE</p>
+                        <div class="absolute top-4 right-4">
+                            <img src="./assets/image/D1GP.webp" alt="D1GP" class="w-12 h-12">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Marcos -->
+                <div class="car-card relative group instructor-card relative overflow-hidden rounded-lg transition-all duration-300">
+                    <img src="./assets/image/Marcos.jpg" alt="Instructor Marcos" class="w-full h-96 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black-100 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="racing-font text-2xl mb-1">Marcos</h3>
+                        <p class="text-orange-500 mb-4">King of Europe 2019</p>
+                        <p class="text-sm">Conhecido por seu estilo agressivo, Marcos ensina técnicas avançadas como kick de embreagem e derrapagem de simulação.</p>
+                        <div class="absolute top-4 right-4">
+                            <img src="./assets/image/D1GP.webp" alt="D1GP" class="w-12 h-12">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contatos -->
+    <section id="contact" class="py-20 bg-black relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+                MANDE MENSAGEM!
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Contato para Informação</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-orange-500 rounded-full p-3">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-white">Endereço</h4>
+                                <p class="text-gray-400">1-1 São Paulo, Interlagos, Rio de Janeiro, Belo Horizonte</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-orange-500 rounded-full p-3">
+                                <i class="fas fa-phone-alt text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-white">Celular</h4>
+                                <p class="text-gray-400">+55 11-1234-56789</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-orange-500 rounded-full p-3">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-semibold text-white">Email</h4>
+                                <p class="text-gray-400">contact@dorifto.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h3 class="text-2xl font-bold text-white mb-6">Nos Siga!</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-orange-500 transition duration-300">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-orange-500 transition duration-300">
+                                <i class="fab fa-facebook-f text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-orange-500 transition duration-300">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-orange-500 transition duration-300">
+                                <i class="fab fa-youtube text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Mande uma Mensagem</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-300 mb-2">Seu Nome</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2">Endereço de Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-gray-300 mb-2">Assunto</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-300 mb-2">Mensagem</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 text-white"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-lg font-bold uppercase tracking-wider hover:from-red-600 hover:to-orange-500 transition duration-300">
+                            Mandar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Copyright -->
+    <footer class="bg-gray-900 py-12 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="racing-font text-3xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600">DORIFTO</span>
+                    <p class="text-gray-400 mt-2">The Ultimate Drift Experience</p>
+                </div>
+                
+                <div class="flex flex-col md:flex-row md:space-x-8 space-y-4 md:space-y-0">
+                    <a href="#" class="text-gray-400 hover:text-orange-500 transition duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-orange-500 transition duration-300">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-orange-500 transition duration-300">FAQ</a>
+                    <a href="#" class="text-gray-400 hover:text-orange-500 transition duration-300">Careers</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 Dorifto. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Botão para subir -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white shadow-lg hover:bg-red-600 transition duration-300 hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Countdown timer
+        const countdown = () => {
+            const countDate = new Date('Dec 12, 2025 00:00:00').getTime();
+            const now = new Date().getTime();
+            const gap = countDate - now;
+            
+            // Time calculations
+            const second = 1000;
+            const minute = second * 60;
+            const hour = minute * 60;
+            const day = hour * 24;
+            
+            // Calculate the remaining time
+            const textDay = Math.floor(gap / day);
+            const textHour = Math.floor((gap % day) / hour);
+            const textMinute = Math.floor((gap % hour) / minute);
+            const textSecond = Math.floor((gap % minute) / second);
+            
+            // Update the HTML
+            document.getElementById('days').innerText = textDay < 10 ?  + textDay : textDay;
+            document.getElementById('hours').innerText = textHour < 10 ?  + textHour : textHour;
+            document.getElementById('minutes').innerText = textMinute < 10 ?  + textMinute : textMinute;
+            document.getElementById('seconds').innerText = textSecond < 10 ?  + textSecond : textSecond;
+        };
+        
+        // Run countdown every second
+        setInterval(countdown, 1000);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Add smoke effect on scroll
+        window.addEventListener('scroll', () => {
+            const smokeElements = document.querySelectorAll('.smoke');
+            const scrollPosition = window.scrollY;
+            
+            smokeElements.forEach((smoke, index) => {
+                if (scrollPosition > 100 * (index + 1)) {
+                    smoke.style.animation = 'smoke 3s infinite';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

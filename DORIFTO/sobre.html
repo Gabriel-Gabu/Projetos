@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> </head>
+    <title>DORIFTO | Sobre</title>
+</head>
+<body>
+
+        <!-- Nav Bar -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-90 backdrop-filter backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <span class="racing-font text-3xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600">DORIFTO</span>
+                </div>
+
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-white hover:text-orange-500 transition duration-300">Home</a>
+                    
+                </div>
+                
+
+                <!-- Esconder Menu -->
+                <div class="md:hidden">
+                    <button class="text-white focus:outline-none" id="mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-black bg-opacity-90 w-full" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-white hover:text-orange-500">Home</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <main id="sobre" class="story-container">
+        
+        <div class="story-header">
+            <h1>Nascemos nas Curvas</h1>
+            <p class="subtitle">A Dorifto não é só uma escola – é o berço de uma nova geração de pilotos.</p>
+        </div>
+
+        <hr class="divider">
+        
+        <div class="story-content">
+            <p>
+                Nossa história foi escrita na fumaça dos pneus e na obsessão por transformar derrapagens em arte. Entendemos que <strong>drift não é só sorte, é física</strong>, e essa é a nossa lei.
+            </p>
+            <p>
+                Fundada por ex-competidores da cena nacional, trazemos para as aulas o mesmo <strong>sangue nos olhos</strong> que nos fez vencer nas pistas. Aqui, não ensinamos só a "jogar o carro de lado". Nós ensinamos a <strong>dominar</strong> cada movimento, cada transferência de peso, cada milissegundo de controle.
+            </p>
+        </div>
+
+        <blockquote>
+            “Transformar o ‘eu acho que sei’ em ‘eu sei que consigo’.”
+        </blockquote>
+
+        <div class="story-content">
+            <p>
+                Queremos que cada aluno saia daqui não só derrapando, mas <strong>entendendo cada reação do carro</strong>. Porque drift de verdade é um diálogo intenso e preciso entre homem e máquina. Essa é a nossa missão. Esse é o nosso legado.
+            </p>
+        </div>
+        
+        <div class="cta-section">
+            <a href="index.html" class="btn">Voltar</a>
+        </div>
+
+    </main>
+
+    <!-- <section id="aulas" class="py-20 bg-black relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="racing-font text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-16 text-center">
+                MÉTODO DE ENSINO
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-900 rounded-xl overflow-hidden shadow-2xl transition duration-500 transform hover:scale-[1.02]">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/image/aula-iniciante.jpg" 
+                             alt="Aula de Drift para Iniciantes" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-green-600 text-white text-sm font-bold px-3 py-1 rounded-full uppercase tracking-wider">Nível 1</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-3">Programa Zero-Angle</h3>
+                        <p class="text-gray-400 mb-4">
+                            Perfeito para quem nunca drifitou. Aprenda os fundamentos: transferência de peso, controle de embreagem e o primeiro giro de 180°.
+                        </p>
+                        <ul class="text-gray-300 space-y-2 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Aulas teóricas e práticas em pista segura.</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Carros de treino com instrutor (dual control).</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Certificado de conclusão do básico.</span>
+                            </li>
+                        </ul>
+                        <a href="#contato">
+                            <button class="w-full py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-lg font-bold uppercase tracking-wider hover:from-red-600 hover:to-orange-500 transition duration-300">
+                                Matricular Agora
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 rounded-xl overflow-hidden shadow-2xl transition duration-500 transform hover:scale-[1.02]">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/image/aula-avancada.jpg" 
+                             alt="Aula de Drift Avançado" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-red-600 text-white text-sm font-bold px-3 py-1 rounded-full uppercase tracking-wider">Nível Pro</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-3">Mastering Tanso & Team Drift</h3>
+                        <p class="text-gray-400 mb-4">
+                            Aprimore o controle em ângulo máximo e domine o Tandem (drift em dupla). Foco em consistência, julgamento de linha e *clipping points*.
+                        </p>
+                        <ul class="text-gray-300 space-y-2 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Simulações de batalha e perseguição.</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Análise de vídeo on-board e telemetria.</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-orange-500 mr-3"></i>
+                                <span>Acesso a carros de alta potência (Stage 3).</span>
+                            </li>
+                        </ul>
+                        <a href="#contato">
+                            <button class="w-full py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-lg font-bold uppercase tracking-wider hover:from-red-600 hover:to-orange-500 transition duration-300">
+                                Ver Pré-Requisitos
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section> -->
+    
+<script>
+    
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+</script>
+
+</body>
+</html>
